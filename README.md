@@ -1,7 +1,7 @@
 # RAG vs. Long-Context Foundation Models
 
 **Statistical Machine Learning: Project Milestone 3**
-Divyansh Rana (S26CSEAIU0156), Bennett University
+piyush gupta  (S25CSEU2419), Bennett University
 
 A Streamlit app that answers questions about a PDF in two ways and compares them:
 
