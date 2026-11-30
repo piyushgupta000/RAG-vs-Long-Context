@@ -1,0 +1,5 @@
+What are the four Coffman conditions for deadlock?
+Which algorithm is called the elevator algorithm?
+Who proposed the Banker's Algorithm?
+What is the server room key code for the OS lab?
+What is the capital of France?

@@ -1,0 +1,6 @@
+Question,RAG answer,RAG time,RAG tokens,RAG correct,LC answer,LC time,LC tokens,LC correct
+What are the four Coffman conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait",1.68,599,True,"Mutual exclusion, hold and wait, no preemption, circular wait",1.3,2769,True
+Which algorithm is called the elevator algorithm?,SCAN,0.62,446,True,SCAN,1.05,2767,True
+Who proposed the Banker's Algorithm?,Edsger Dijkstra,1.0,446,True,Edsger Dijkstra,0.74,2767,True
+What is the server room key code for the OS lab?,MANGO-4417,0.93,590,True,MANGO-4417,0.89,2771,True
+What is the capital of France?,Not found,0.62,443,True,Not found,0.85,2766,True

@@ -1,0 +1,3 @@
+Method,Accuracy %,Avg time (sec),Avg input tokens
+RAG,100,0.97,504.8
+Long-Context,100,0.97,2768
